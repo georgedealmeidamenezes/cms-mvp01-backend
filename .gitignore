@@ -1,0 +1,40 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Dados locais do Flask e SQLite
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# Distribuicao e build
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Arquivos locais do editor
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+*~
