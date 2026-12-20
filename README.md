@@ -156,7 +156,7 @@ O relacionamento entre segmentos e clientes é do tipo 1:N.
 
 ## Regras de negócio
 
-- CNPJ numérico obrigatório, válido e único.
+- CNPJ obrigatório e único, com validação de formato numérico.
 - Razão social obrigatória e única após normalização.
 - Segmento econômico válido.
 - Região derivada da unidade federativa.
@@ -221,8 +221,12 @@ de desenvolvimento e demonstração acadêmica.
 
 ## Status
 
-Backend funcional, documentado e validado por testes
-automatizados, preparado para a etapa de integração.
+Backend funcional, documentado, integrado ao frontend
+e validado por testes unitários, testes de integração
+automatizados e testes funcionais manuais.
+
+A execução final da suíte automatizada em ambiente
+isolado apresentou 42 testes aprovados.
 
 ## Autor
 
