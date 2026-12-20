@@ -4,8 +4,10 @@
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 from werkzeug.exceptions import HTTPException
-
 from banco import inicializar_banco
+from documentacao import registrar_documentacao
+
+
 
 from servicos import (
     listar_clientes,
@@ -25,7 +27,7 @@ from servicos import (
 # Inicialização da aplicação Flask
 
 app = Flask(__name__)
-
+registrar_documentacao(app)
 
 # Comunicação entre Front-end e Back-end
 
@@ -173,3 +175,6 @@ if __name__ == "__main__":
         port=5000,
         debug=False
     )
+    
+    
+    
